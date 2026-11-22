@@ -1,0 +1,134 @@
+[
+ {
+  "id": 1,
+  "live": "bru2",
+  "parte_original": "bru2_01 a bru2_02 (min 7:35 a 8:28 do trecho 01-03)",
+  "arquivo": "momentos/bru2_policia_derruba_lucia.mp4",
+  "tipo": [
+   "policia",
+   "fail"
+  ],
+  "descricao": "Lucia foge a pe e e derrubada pela policia (missao do assalto)",
+  "usado_em": [
+   "corte_L"
+  ]
+ },
+ {
+  "id": 2,
+  "live": "bru1",
+  "parte_original": "bru1_02 (min 14:05 a 15:11 do lote 00-04)",
+  "arquivo": "momentos/bru1_tiroteio_barco.mp4",
+  "tipo": [
+   "tiroteio",
+   "fuga"
+  ],
+  "descricao": "Entrega de aviao vira tiroteio com traficantes no barco e fuga",
+  "usado_em": [
+   "corte_M"
+  ]
+ },
+ {
+  "id": 3,
+  "live": "bru1",
+  "parte_original": "bru1_04 (min 24:12 a 24:38 do lote 00-04)",
+  "arquivo": "momentos/bru1_comentario_no_clima.mp4",
+  "tipo": [
+   "fala_brufindel",
+   "humor"
+  ],
+  "descricao": "Brufindel comenta Jason e Lucia no clima ('a gente ta pegando fogo')",
+  "usado_em": [
+   "corte_N"
+  ]
+ },
+ {
+  "id": 4,
+  "live": "bru1",
+  "parte_original": "bru1_05-06 (min 5:15 a 6:16 do lote 05-09)",
+  "arquivo": "momentos/bru1_jacare_morte.mp4",
+  "tipo": [
+   "morte",
+   "animal",
+   "fail"
+  ],
+  "descricao": "Brufindel enfrenta jacare no pantano e morre ('meu Deus meu Deus'), tela 'se fodeu'",
+  "usado_em": [
+   "corte_O"
+  ]
+ },
+ {
+  "id": 5,
+  "live": "bru1",
+  "parte_original": "bru1_09 (min 25:00 a 30:00 do lote 05-09)",
+  "arquivo": "momentos/bru1_mergulho_naufragio.mp4",
+  "tipo": [
+   "segredo",
+   "exploracao"
+  ],
+  "descricao": "Mergulho em navio naufragado atras de tesouro (missao secundaria) - possivel Plantao",
+  "usado_em": []
+ },
+ {
+  "id": 6,
+  "live": "bru1",
+  "parte_original": "bru1_14 (min 29:12 a 29:52 do lote 10-14)",
+  "arquivo": "momentos/bru1_batida_onibus_raiva.mp4",
+  "tipo": [
+   "batida",
+   "fail",
+   "raiva"
+  ],
+  "descricao": "Bate o carro num onibus na perseguicao e xinga muito (missao falhou)",
+  "usado_em": [
+   "corte_P"
+  ]
+ },
+ {
+  "id": 7,
+  "live": "bru1",
+  "parte_original": "bru1_14 (min 27:25 a 28:40 do lote 10-14)",
+  "arquivo": "momentos/bru1_por_do_sol_neon.mp4",
+  "tipo": [
+   "bonito",
+   "edit"
+  ],
+  "descricao": "Superesportivo em Vice City no por do sol neon, tunel e viaduto - material para Edit",
+  "usado_em": []
+ },
+ {
+  "id": 8,
+  "live": "bru1",
+  "parte_original": "bru1_15 (min 1:58 a 2:20 do lote 15-18)",
+  "arquivo": "momentos/bru1_carro_capotado.mp4",
+  "tipo": [
+   "batida",
+   "fail"
+  ],
+  "descricao": "Na nova tentativa da perseguicao, o carro capota de cabeca pra baixo ('Meu Deus!')",
+  "usado_em": []
+ },
+ {
+  "id": 9,
+  "live": "bru1",
+  "parte_original": "bru1_16 (min 7:16 a 9:08 do lote 15-18)",
+  "arquivo": "momentos/bru1_corredor_portas.mp4",
+  "tipo": [
+   "confusao"
+  ],
+  "descricao": "Lucia perdida no corredor de portas que mudam ('tem porta de tudo que e lado')",
+  "usado_em": [
+   "corte_Q"
+  ]
+ },
+ {
+  "id": 10,
+  "live": "bru1",
+  "parte_original": "bru1_17 (min 16:40 a 17:10 do lote 15-18)",
+  "arquivo": "momentos/bru1_loja_penhores_20dolares.mp4",
+  "tipo": [
+   "humor"
+  ],
+  "descricao": "Vende item na loja de penhores e reclama: 'Porra, 20 dolares so'",
+  "usado_em": []
+ }
+]

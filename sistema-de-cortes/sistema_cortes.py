@@ -154,7 +154,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         prox = (grupos[n + 1][0]["i"] - ini) if n + 1 < len(grupos) else dur
         b = min(prox, grupo[-1]["f"] - ini + 0.6, dur)  # some na pausa, nao fica "parado"
         txt = censurar(" ".join(p["t"] for p in grupo)).upper().replace("{", "").replace("}", "")
-        linhas.append(f"Dialogue: 0,{ass_tempo(max(0, a))},{ass_tempo(max(a + 0.3, b))},Leg,,0,0,0,,{txt}")
+        fim_leg = min(prox, max(a + 0.3, b))  # nunca encosta na próxima legenda
+        linhas.append(f"Dialogue: 0,{ass_tempo(max(0, a))},{ass_tempo(fim_leg)},Leg,,0,0,0,,{txt}")
     with open(arq, "w") as f:
         f.write(cab + "\n".join(linhas) + "\n")
 
