@@ -157,7 +157,9 @@
    "misterio"
   ],
   "descricao": "Laboratorio escondido no pantano: cofre com codigo, documentos de experimentos ('o 0040 deu merda', 'o que e aquele grandao?') - forte para Plantao",
-  "usado_em": []
+  "usado_em": [
+   "plantao_experimento_secreto"
+  ]
  },
  {
   "id": 13,
@@ -198,5 +200,234 @@
   ],
   "descricao": "Briga na mao com caras num acampamento na praia ('pega na porrada', 'toma', 'da-lhe cabecada')",
   "usado_em": []
+ },
+ {
+  "id": 16,
+  "live": "bru4",
+  "parte_original": "bru4_03 (min 20:05 a 21:50 do lote 00-03)",
+  "arquivo": "momentos/bru4_homem_camarao.mp4",
+  "tipo": [
+   "briga",
+   "humor",
+   "fala_brufindel"
+  ],
+  "descricao": "Briga com a turma da loja Shrimp and Save e rouba a van rosa ('Eu sou o homem camarao agora')",
+  "usado_em": [
+   "corte_U"
+  ]
+ },
+ {
+  "id": 17,
+  "live": "bru4",
+  "parte_original": "bru4_07-08 (min 19:55 a 28:25 do lote 04-08)",
+  "arquivo": "momentos/bru4_missao_pe_grande.mp4",
+  "tipo": [
+   "missao",
+   "misterio",
+   "susto"
+  ],
+  "descricao": "Missao do pe grande (Mr. Mangrove): cacadores com EMF, criatura de arvore aparece e todos fogem",
+  "usado_em": [
+   "corte_V"
+  ]
+ },
+ {
+  "id": 18,
+  "live": "bru4",
+  "parte_original": "bru4_04-05 (min 5:30 a 11:10 do lote 04-08)",
+  "arquivo": "momentos/bru4_briga_cara_headset.mp4",
+  "tipo": [
+   "briga",
+   "humor",
+   "fala_brufindel"
+  ],
+  "descricao": "Provoca um casal ('voces vao transar? se for eu quero ver') e briga com um cara de headset ('levanta, nao vai levantar nao')",
+  "usado_em": []
+ },
+ {
+  "id": 19,
+  "live": "bru4",
+  "parte_original": "bru4_04 (min 1:00 a 2:30 do lote 04-08)",
+  "arquivo": "momentos/bru4_van_camarao_por_do_sol.mp4",
+  "tipo": [
+   "bonito",
+   "edit"
+  ],
+  "descricao": "Van rosa do camarao na rodovia ao por do sol - material para Edit",
+  "usado_em": []
+ },
+ {
+  "id": 20,
+  "live": "bru4",
+  "parte_original": "bru4_11 (min 15:30 a 16:10 do lote 09-13)",
+  "arquivo": "momentos/bru4_pouso_aviao_batida.mp4",
+  "tipo": [
+   "batida",
+   "fail",
+   "fala_brufindel"
+  ],
+  "descricao": "Pousa o hidroaviao, sai da pista e bate nos conteineres ('AAAH! Nossa, bateu! Meu Deus!')",
+  "usado_em": [
+   "corte_W"
+  ]
+ },
+ {
+  "id": 21,
+  "live": "bru4",
+  "parte_original": "bru4_12-13 (min 19:00 a 23:40 do lote 09-13)",
+  "arquivo": "momentos/bru4_tiroteio_hangar.mp4",
+  "tipo": [
+   "missao",
+   "tiroteio",
+   "fuga"
+  ],
+  "descricao": "Missao: negocio com motoqueiros no hangar vira tiroteio e fuga de aviao (pouca fala do Brufindel)",
+  "usado_em": []
+ },
+ {
+  "id": 22,
+  "live": "bru4",
+  "parte_original": "bru4_10 (min 12:00 a 14:00 do lote 09-13)",
+  "arquivo": "momentos/bru4_voo_hidroaviao.mp4",
+  "tipo": [
+   "bonito",
+   "edit"
+  ],
+  "descricao": "Voo de hidroaviao sobre os pantanos e o mar de Leonida - material para Edit",
+  "usado_em": []
+ },
+ {
+  "id": 23,
+  "live": "bru4",
+  "parte_original": "bru4_17 (min 19:30 a 21:00 do lote 14-18)",
+  "arquivo": "momentos/bru4_briga_festa_piscina.mp4",
+  "tipo": [
+   "briga",
+   "missao"
+  ],
+  "descricao": "Missao secundaria: resgatar a esposa de um turista numa festa na piscina - briga na mao com varios (pouca fala do Brufindel)",
+  "usado_em": []
+ },
+ {
+  "id": 24,
+  "live": "bru4",
+  "parte_original": "bru4_22-23 (min 22:10 a 31:30 do lote 19-23)",
+  "arquivo": "momentos/bru4_missao_pantano_helicoptero.mp4",
+  "tipo": [
+   "missao",
+   "tiroteio",
+   "fuga",
+   "bonito"
+  ],
+  "descricao": "Missao: ataque a acampamento no pantano de helicoptero e perseguicao de aerobarco ao por do sol (pouca fala do Brufindel)",
+  "usado_em": [
+   "corte_X"
+  ]
+ },
+ {
+  "id": 25,
+  "live": "bru4",
+  "parte_original": "bru4_23 (min 26:55 a 27:20 do lote 19-23)",
+  "arquivo": "momentos/bru4_esqueci_lucia.mp4",
+  "tipo": [
+   "humor",
+   "fala_brufindel"
+  ],
+  "descricao": "No meio da perseguicao: 'Mano, que horas sao? Puta que pariu! Eu tinha que buscar a Lucia as 4h da tarde'",
+  "usado_em": []
+ },
+ {
+  "id": 26,
+  "live": "bru4",
+  "parte_original": "bru4_19 (min 0:55 a 4:25 do lote 19-23)",
+  "arquivo": "momentos/bru4_fliperama_bang_buck.mp4",
+  "tipo": [
+   "curiosidade"
+  ],
+  "descricao": "Fliperama 'Bang! Bang! Buck' dentro do jogo (minigame de cacar cervos) - 'o controle e muito escroto'",
+  "usado_em": []
+ },
+ {
+  "id": 27,
+  "live": "bru4",
+  "parte_original": "bru4_27 (min 20:05 a 21:50 do lote 24-28)",
+  "arquivo": "momentos/bru4_supercarro_batida.mp4",
+  "tipo": [
+   "batida",
+   "fail",
+   "fala_brufindel"
+  ],
+  "descricao": "Rouba supercarro: 'se eu bater isso aqui vai arrebentar o carro todo' e bate logo depois ('Meu Deus!'), depois 'aqui eu morri'",
+  "usado_em": [
+   "corte_Y"
+  ]
+ },
+ {
+  "id": 28,
+  "live": "bru4",
+  "parte_original": "bru4_28 (min 25:00 a 29:20 do lote 24-28)",
+  "arquivo": "momentos/bru4_corrida_quadriciclo.mp4",
+  "tipo": [
+   "corrida",
+   "raiva"
+  ],
+  "descricao": "Corrida de quadriciclo com eliminacao na pista de terra ao por do sol ('vai tomar no c*, porra', 'eu estava de boa')",
+  "usado_em": []
+ },
+ {
+  "id": 29,
+  "live": "bru4",
+  "parte_original": "bru4_29-30 (min 7:00 a 12:00 do lote 29-33)",
+  "arquivo": "momentos/bru4_corridas_raiva_desistiu.mp4",
+  "tipo": [
+   "corrida",
+   "raiva",
+   "fail",
+   "batida"
+  ],
+  "descricao": "Corridas de buggy e caminhonete: xinga o jogo ('da pra fazer drift? da pra fazer merda nenhuma'), capota e aparece DESISTIU ('desisti da corrida')",
+  "usado_em": [
+   "corte_Z"
+  ]
+ },
+ {
+  "id": 30,
+  "live": "bru4",
+  "parte_original": "bru4_35-36 (min 14:22 a 14:52 do lote 34-38)",
+  "arquivo": "momentos/bru4_fantasma_mata.mp4",
+  "tipo": [
+   "segredo",
+   "misterio",
+   "susto"
+  ],
+  "descricao": "Figura fantasma branca aparece ao lado do Jason na mata ('Meu Deus, voce e da p*ta')",
+  "usado_em": []
+ },
+ {
+  "id": 31,
+  "live": "bru4",
+  "parte_original": "bru4_38 (min 25:30 a 26:30 do lote 34-38)",
+  "arquivo": "momentos/bru4_aviao_caido_pantano.mp4",
+  "tipo": [
+   "segredo",
+   "exploracao"
+  ],
+  "descricao": "Aviao caido no meio do pantano (possivel segredo para Plantao)",
+  "usado_em": []
+ },
+ {
+  "id": 32,
+  "live": "bru4",
+  "parte_original": "bru4_40 (min 7:00 a 8:00 do lote 39-41)",
+  "arquivo": "momentos/bru4_monstro_experimento.mp4",
+  "tipo": [
+   "segredo",
+   "misterio",
+   "susto"
+  ],
+  "descricao": "Monstro mutante (experimento 0040 do laboratorio) pula em cima do Jason numa cabana - Brufindel calado",
+  "usado_em": [
+   "plantao_experimento_secreto"
+  ]
  }
 ]
