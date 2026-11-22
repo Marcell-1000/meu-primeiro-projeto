@@ -96,11 +96,13 @@ def main():
     ap.add_argument("--ass")
     ap.add_argument("--sem-legenda-jogo", action="store_true")
     ap.add_argument("--fade", type=float, default=0)
+    ap.add_argument("--aspecto", type=float, default=9/16, help="largura/altura do recorte (9/16 = tela cheia; 3/4 = menos zoom)")
+    ap.add_argument("--y0", type=int, default=-1, help="altura onde o video comeca no formato com faixas")
     ap.add_argument("--fixo", action="append", default=[], help="ini:fim:centro_x(0-1) forca o enquadramento")
     a = ap.parse_args()
 
     W, H, fps, dur = info(a.entrada)
-    cw = int(H * 9 / 16) // 2 * 2
+    cw = int(H * a.aspecto) // 2 * 2
     xs = trajetoria(a.entrada, W, H, fps, cw)
     for f in a.fixo:
         i0, i1, c = [float(v) for v in f.split(":")]
@@ -126,7 +128,19 @@ def main():
     for i, f in enumerate(frames(a.entrada, W, H)):
         cx = xs[min(i, len(xs) - 1)]
         x0 = int(round(cx - cw / 2))
-        out = cv2.resize(f[:, x0:x0 + cw], (OW, OH), interpolation=cv2.INTER_LANCZOS4)
+        rec = f[:, x0:x0 + cw]
+        if abs(a.aspecto - 9 / 16) < 1e-6:
+            out = cv2.resize(rec, (OW, OH), interpolation=cv2.INTER_LANCZOS4)
+        else:
+            fh = int(OW * H / cw) // 2 * 2
+            fg = cv2.resize(rec, (OW, fh), interpolation=cv2.INTER_LANCZOS4)
+            bw = int(H * OW / OH) // 2 * 2
+            bx = min(max(int(cx - bw / 2), 0), W - bw)
+            pequeno = cv2.resize(f[:, bx:bx + bw], (OW // 8, OH // 8), interpolation=cv2.INTER_AREA)
+            out = cv2.resize(cv2.GaussianBlur(pequeno, (0, 0), 3), (OW, OH), interpolation=cv2.INTER_LINEAR)
+            out = (out * 0.55).astype(np.uint8)
+            y0 = a.y0 if a.y0 >= 0 else (OH - fh) // 2 + 60
+            out[y0:y0 + fh] = fg
         if not a.sem_legenda_jogo:
             t = legenda_jogo(f, W, H)
             if t is not None:

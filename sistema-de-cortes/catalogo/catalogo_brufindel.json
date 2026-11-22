@@ -130,5 +130,73 @@
   ],
   "descricao": "Vende item na loja de penhores e reclama: 'Porra, 20 dolares so'",
   "usado_em": []
+ },
+ {
+  "id": 11,
+  "live": "bru3",
+  "parte_original": "bru3_01 (min 8:53 a 9:28 do lote 00-04)",
+  "arquivo": "momentos/bru3_jacare_moto.mp4",
+  "tipo": [
+   "batida",
+   "animal",
+   "fail",
+   "jacare"
+  ],
+  "descricao": "Atropela jacare de moto e sai voando ('Meu Deus, o jacare!')",
+  "usado_em": [
+   "corte_R"
+  ]
+ },
+ {
+  "id": 12,
+  "live": "bru3",
+  "parte_original": "bru3_04 (min 26:30 a 29:50 do lote 00-04)",
+  "arquivo": "momentos/bru3_laboratorio_cofre.mp4",
+  "tipo": [
+   "segredo",
+   "misterio"
+  ],
+  "descricao": "Laboratorio escondido no pantano: cofre com codigo, documentos de experimentos ('o 0040 deu merda', 'o que e aquele grandao?') - forte para Plantao",
+  "usado_em": []
+ },
+ {
+  "id": 13,
+  "live": "bru3",
+  "parte_original": "bru3_02 (min 17:00 a 18:00 do lote 00-04)",
+  "arquivo": "momentos/bru3_por_do_sol_rio.mp4",
+  "tipo": [
+   "bonito",
+   "edit"
+  ],
+  "descricao": "Por do sol no rio do pantano, pier de madeira - material para Edit",
+  "usado_em": []
+ },
+ {
+  "id": 14,
+  "live": "bru3",
+  "parte_original": "bru3_06 (min 8:10 a 9:00 do lote 05-09)",
+  "arquivo": "momentos/bru3_efigie_jacare_branco.mp4",
+  "tipo": [
+   "segredo",
+   "misterio",
+   "jacare",
+   "susto"
+  ],
+  "descricao": "Efigie em chamas no pantano: figura fantasma de mulher aparece e um jacare branco (albino) ataca",
+  "usado_em": [
+   "corte_T"
+  ]
+ },
+ {
+  "id": 15,
+  "live": "bru3",
+  "parte_original": "bru3_08 (min 18:45 a 19:50 do lote 05-09)",
+  "arquivo": "momentos/bru3_briga_acampamento.mp4",
+  "tipo": [
+   "briga",
+   "humor"
+  ],
+  "descricao": "Briga na mao com caras num acampamento na praia ('pega na porrada', 'toma', 'da-lhe cabecada')",
+  "usado_em": []
  }
 ]
