@@ -429,5 +429,163 @@
   "usado_em": [
    "plantao_experimento_secreto"
   ]
+ },
+ {
+  "id": 33,
+  "live": "bru5",
+  "parte_original": "bru5_03 (min 21:20 a 21:36 do lote 00-04)",
+  "arquivo": "momentos/bru5_seta_gta.mp4",
+  "tipo": [
+   "humor",
+   "fala_brufindel",
+   "reclamacao",
+   "compilado"
+  ],
+  "descricao": "Liga a seta sem querer e reclama: 'quem usa seta na porra do GTA, velho?' - para compilado de reclamacoes/aprendendo o jogo"
+ },
+ {
+  "id": 34,
+  "live": "bru5",
+  "parte_original": "bru5_03 (min 21:56 a 22:41 do lote 00-04)",
+  "arquivo": "momentos/bru5_assalto_educado.mp4",
+  "tipo": [
+   "humor",
+   "fala_brufindel",
+   "assalto",
+   "compilado"
+  ],
+  "descricao": "Assalta a lojinha Tees Towels todo educado: 'Boa noite, moco, tudo bem? To a fim de dinheiro, minha senhora' ... 'Cala a boca!' - para compilado de assaltos/criminoso educado"
+ },
+ {
+  "id": 35,
+  "live": "bru5",
+  "parte_original": "bru5_08-09 (min 16:55 a 18:53 do lote 05-09)",
+  "arquivo": "../bru5c/corte_S_salao.mp4",
+  "tipo": [
+   "humor",
+   "fala_brufindel",
+   "compilado"
+  ],
+  "descricao": "Bate o carro chegando no salao, pede 'me deixa linda e pimpona', chama o salao de moquifo e sai: 'gente, cade meu carro?' - virou o corte S"
+ },
+ {
+  "id": 36,
+  "live": "bru5",
+  "parte_original": "bru5_12-14 (min 18:30 a 32:00 do lote 10-14)",
+  "arquivo": "../bru5h/corte_rum_vizinha_completo_v2.mp4",
+  "tipo": [
+   "missao",
+   "humor",
+   "fala_brufindel",
+   "tiroteio",
+   "policia"
+  ],
+  "descricao": "Missao buscar o rum da vizinha Shirley: tiroteio, policia, esquece o rum, troca de roupa e so tem crocs, volta, pega o rum e ela nao esta em casa - virou corte (final PERDEU) | versao completa: no dia seguinte cai da moto empinando, entrega xingando e ela agradece toda fofa"
+ },
+ {
+  "id": 37,
+  "live": "bru5",
+  "parte_original": "bru5_10 (min 1:40 a 2:40 do lote 10-14)",
+  "arquivo": "",
+  "tipo": [
+   "briga",
+   "compilado"
+  ],
+  "descricao": "Briga no estacionamento da loja de armas: 'calma, amigo... chega na porrada so' e espanca o cara"
+ },
+ {
+  "id": 38,
+  "live": "bru5",
+  "parte_original": "bru5_17 (min 10:48 a 11:04 do lote 15-19)",
+  "arquivo": "momentos/bru5_queda_moto_empinando.mp4",
+  "tipo": [
+   "comedia_fisica",
+   "fail",
+   "compilado"
+  ],
+  "descricao": "Empina a moto e cai de costas no meio da rua ('Que isso, eu? Nossa, nossa, meu Deus') - aleatorio, bom pro compilado de comedia fisica"
+ },
+ {
+  "id": 39,
+  "live": "bru5",
+  "parte_original": "bru5_19 (min 26:40 a 27:45 do lote 15-19)",
+  "arquivo": "",
+  "tipo": [
+   "tiroteio",
+   "compilado"
+  ],
+  "descricao": "Aviao caido pegando fogo, saqueia e aparecem bandidos: 'por que que eu sai do meu carro? como esses filhos da puta apareceram aqui ja?'"
+ },
+ {
+  "id": 40,
+  "live": "bru5",
+  "parte_original": "bru5_17 (min 15:45 a 16:05 do lote 15-19)",
+  "arquivo": "",
+  "tipo": [
+   "humor",
+   "reclamacao",
+   "compilado"
+  ],
+  "descricao": "Faz reforma na casa para o papagaio: 'tudo isso para um periquito'"
+ },
+ {
+  "id": 41,
+  "live": "bru5",
+  "parte_original": "bru5_23-24 (min 27:30 a 28:25 do lote 20-24)",
+  "arquivo": "",
+  "tipo": [
+   "npc",
+   "compilado"
+  ],
+  "descricao": "NPC cai morto na porta do salao: 'saco, mano, o cara foi morrer na frente da loja' - cena escura, so serve de complemento em compilado de NPC"
+ },
+ {
+  "id": 42,
+  "live": "bru5",
+  "parte_original": "bru5_25-26 (min 6:40 a 7:55 do lote 25-29)",
+  "arquivo": "../bru5k/corte_heroi_gangue.mp4",
+  "tipo": [
+   "fail",
+   "morte",
+   "briga",
+   "fala_brufindel"
+  ],
+  "descricao": "Ve um cara apanhando da gangue e vai ajudar, apanha ate morrer (se fodeu) e acorda: 'caralho, eles me roubaram tudo, mano!' - virou corte"
+ },
+ {
+  "id": 43,
+  "live": "bru5",
+  "parte_original": "bru5_26 (min 14:05 a 14:30 do lote 25-29)",
+  "arquivo": "momentos/bru5_queda_moto_noite.mp4",
+  "tipo": [
+   "comedia_fisica",
+   "fail",
+   "compilado"
+  ],
+  "descricao": "Cai da moto a noite e reclama: 'mano, caralho, eu literalmente apertei pro lado, velho' - aleatorio, compilado de comedia fisica"
+ },
+ {
+  "id": 44,
+  "live": "bru5",
+  "parte_original": "bru5_42-43 (min 19:13 a 20:05 do lote 40-44)",
+  "arquivo": "../bru5o/corte_velhinha_lambreta.mp4",
+  "tipo": [
+   "npc",
+   "humor",
+   "aleatorio"
+  ],
+  "descricao": "Velhinha de lambreta assalta turista com arma, Jason derruba ela, devolve a carteira e o turista ainda xinga - virou corte"
+ },
+ {
+  "id": 45,
+  "live": "bru5",
+  "parte_original": "bru5_46-47 (min 11:44 a 12:37 do lote 45-49)",
+  "arquivo": "../bru5q/corte_monstro_mata.mp4",
+  "tipo": [
+   "misterio",
+   "susto",
+   "compilado"
+  ],
+  "descricao": "Monstro de arvore sai do mato, arrasta o Jason e ele acorda na beira do rio - virou corte (bom pro compilado de sustos)"
  }
 ]

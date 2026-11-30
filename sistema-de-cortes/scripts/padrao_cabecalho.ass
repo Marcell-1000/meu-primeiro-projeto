@@ -1,0 +1,15 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+ScriptType: v4.00+
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Tit,DejaVu Sans,58,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,6,0,7,385,30,70,1
+Style: Cred,DejaVu Sans,40,&H00FFFFFF,&H000000FF,&H00932EFF,&H00932EFF,1,0,0,0,100,100,0,0,3,12,0,7,400,30,262,1
+Style: Marca,DejaVu Sans,30,&H000AD6FF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,4,0,7,405,30,338,1
+Style: Leg,DejaVu Sans,78,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,8,0,2,50,50,90,1
+Style: Narr,DejaVu Sans,54,&H00000000,&H000000FF,&H000AD6FF,&H000AD6FF,1,0,0,0,100,100,0,0,3,14,0,8,60,60,480,1
+Style: Npc,DejaVu Sans,70,&H00C77BFF,&H000000FF,&H00000000,&H64000000,1,1,0,0,100,100,0,0,1,6,2,2,50,50,90,1
+Style: Perdeu,DejaVu Sans,170,&H00FFFFFF,&H000000FF,&H003C2EFF,&H003C2EFF,1,0,0,0,100,100,4,0,3,40,0,5,0,0,0,1
+
